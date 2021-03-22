@@ -39,7 +39,10 @@ A whole book about Git.
 
 #### Git Bash for Windows
 
-<!-- replace this comment with info about using git bash -->
+* To access the drives using Git Bash, you'll have to use
+```sh
+cd /<drive letter>/<remaining path>
+```
 
 ### Conventions
 
