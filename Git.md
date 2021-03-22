@@ -35,6 +35,12 @@ A whole book about Git.
 
 ## Working with Git
 
+### Environment
+
+#### Git Bash for Windows
+
+<!-- replace this comment with info about using git bash -->
+
 ### Conventions
 
 * Parameters inside `<angle>` brackets are mandatory.
