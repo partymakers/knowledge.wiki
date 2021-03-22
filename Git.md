@@ -4,14 +4,14 @@
 
 ### On undoing, fixing, or removing commits in git ([web](https://sethrobertson.github.io/GitFixUm/fixup.html))
 
-Very useful when you screw something up. Remember to contact your team before doing something drastic, such as rewriting history.
+It can come in handy if you screw something up. Remember to contact your team before doing something drastic, such as rewriting history.
 
 ### Pro Git ([pdf](https://github.com/progit/progit2/releases/download/2.1.299/progit.pdf)) ([epub](https://github.com/progit/progit2/releases/download/2.1.299/progit.epub)) ([web](https://git-scm.com/book/en/v2))
 
 > by Scott Chacon and Ben Straub and published by Apress \
 > Creative Commons Attribution Non Commercial Share Alike 3.0 license
 
-Whole book about Git.
+A whole book about Git.
 
 ## Working with Git
 
@@ -81,7 +81,7 @@ You know how to do it! 🙂
 git add <path...>
 ```
 
-##### Whole directory and its contents
+##### Add a whole directory and its contents
 
 ```sh
 git add <dir...>
@@ -103,7 +103,7 @@ git add - # previous working directory and its contents
 
 #### Commit
 
-Try to commit regularly. Ideally each commit should describe a single change in the project.
+Try to commit regularly. Ideally, each commit should describe a single change in the project.
 
 ##### Always check what you are committing
 
@@ -117,13 +117,13 @@ git status
 git commit [-m <message>]
 ```
 
-##### If you haven't already added your changes
+##### If you haven't added your changes already
 
 ```sh
 git commit -a [-m <message>]
 ```
 
-##### If you forgot to add something after commit
+##### If you've forgoten to add something after commit
 
 ```sh
 git add <path...>
