@@ -1,15 +1,35 @@
 # Git
 
+## Table of contents
+
+<!-- for markdown-toc script -->
+<!-- toc -->
+
+- [Useful links](#useful-links)
+  * [On undoing, fixing, or removing commits in git](#on-undoing-fixing-or-removing-commits-in-git)
+  * [Pro Git](#pro-git)
+- [Working with Git](#working-with-git)
+  * [Conventions](#conventions)
+  * [Get help](#get-help)
+  * [Basic workflow](#basic-workflow)
+  * [Tricks](#tricks)
+- [To do](#to-do)
+
+<!-- tocstop -->
+
 ## Useful links
 
-### On undoing, fixing, or removing commits in git ([web](https://sethrobertson.github.io/GitFixUm/fixup.html))
+### On undoing, fixing, or removing commits in git
+
+> [web](https://sethrobertson.github.io/GitFixUm/fixup.html)
 
 It can come in handy if you screw something up. Remember to contact your team before doing something drastic, such as rewriting history.
 
-### Pro Git ([pdf](https://github.com/progit/progit2/releases/download/2.1.299/progit.pdf)) ([epub](https://github.com/progit/progit2/releases/download/2.1.299/progit.epub)) ([web](https://git-scm.com/book/en/v2))
+### Pro Git
 
 > by Scott Chacon and Ben Straub and published by Apress \
-> Creative Commons Attribution Non Commercial Share Alike 3.0 license
+> Creative Commons Attribution Non Commercial Share Alike 3.0 license \
+> [pdf](https://github.com/progit/progit2/releases/download/2.1.299/progit.pdf), [epub](https://github.com/progit/progit2/releases/download/2.1.299/progit.epub), [web](https://git-scm.com/book/en/v2)
 
 A whole book about Git.
 
