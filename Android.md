@@ -6,7 +6,7 @@
 4. [Introduction to activities](https://developer.android.com/guide/components/activities/intro-activities.html)
 5. [Android Developer Fundamentals Course v2](https://google-developer-training.github.io/android-developer-fundamentals-course-concepts-v2/) - concepts (10 lessons)
 
-### NAJS Android courses
+### NAJS Android courses (Udacity)
 
 1. [Fundamentals](https://www.udacity.com/course/new-android-fundamentals--ud851)
 2. [Advanced](https://www.udacity.com/course/advanced-android-app-development--ud855)
